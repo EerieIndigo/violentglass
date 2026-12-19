@@ -258,15 +258,15 @@ content: "\00a0\00a0";
 body {
 font-size: var(--txt-size-main);
 color: var(--txt-main);
-
+background-color: var(--flat-dark-bg); 
 }
 
 #outer {
 display: flex;
 flex-direction: column;
 min-height: 100vh;
+background-color: var(--flat-dark-bg); /*Redundancy in attempt to fix safari mobil tint*/
 background: var(--bg1);
-
 }
 
 #inner {
