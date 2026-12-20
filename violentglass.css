@@ -254,7 +254,7 @@ dd.fandom.tags a,
 content: "\00a0\00a0";
 
 }
-
+html, 
 body {
 font-size: var(--txt-size-main);
 color: var(--txt-main);
@@ -265,7 +265,6 @@ background-color: var(--flat-dark-bg);
 display: flex;
 flex-direction: column;
 min-height: 100vh;
-background-color: var(--flat-dark-bg); /*Redundancy in attempt to fix safari mobil tint*/
 background: var(--bg1);
 }
 
@@ -957,7 +956,7 @@ max-width: 100%;
 padding: 3% 5%;
 margin-top: 2%;
 border-top: var(--border-width) solid var(--glass-line);
-background: linear-gradient(to top, var(--bg1) 70%, var(--bg2) 100%);
+background: var(--bg1);
 overflow: hidden;
 overflow-wrap: anywhere;
 font-size: 0.8em;
@@ -2507,7 +2506,7 @@ overflow-wrap: anywhere;
 word-break: normal;
 margin-bottom: 3%;
 backdrop-filter: saturate(125%);
-
+overflow: hidden;
 }
 
 li.blurb,
@@ -3402,7 +3401,7 @@ border: none;
 .filters .more dt.search,
 .filters dt.autocomplete.search {
 margin-block: 1em 0.25em;
-
+overflow: hidden;
 }
 
 .filters .warning {
