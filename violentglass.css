@@ -1,9 +1,9 @@
 /* ==UserStyle==
-@name           archiveofourown.org/users/EerieIndigo/skins
+@name           Violent Glass - AO3 Skin
 @namespace      github.com/openstyles/stylus
-@version        1.0.0
+@version        1.2.0
 @description    A new userstyle
-@author         Me
+@author         EerieIndigo
 ==/UserStyle== */
 @-moz-document domain("archiveofourown.org") {
 
@@ -191,12 +191,7 @@ system-ui,
 sans-serif;
 font-weight: var(--txt-bold);
 
-}
-
-h2 {
-padding: 10px 15px;
-
-}
+} 
 
 kbd,
 tt,
@@ -352,11 +347,9 @@ line-height: 1.2;
 }
 
 h2.heading:has(+ .navigation.actions.module) {
-display: block;
-margin-top: 0;
-
+margin-top: 0; 
 }
-
+	 
 hr {
 border: none;
 border-bottom: 3px double;
@@ -453,7 +446,7 @@ align-items: center;
 box-sizing: border-box;
 min-height: 2.571em;
 
-}
+} 
 
 #header div.clear {
 display: none;
@@ -504,9 +497,7 @@ border: 1px solid var(--glass-line)!important;
 border-radius: var(--radius-mid);
 box-shadow: var(--shadow);
 background: var(--glass-strong);
-backdrop-filter: blur(10px) saturate(130%);
 font-size: 0.95em;
-
 }
 
 #header nav:not(:has(.open)) li.dropdown:hover::before,
@@ -677,7 +668,7 @@ box-sizing: content-box;
 height: var(--greeting-icon-size);
 min-height: var(--greeting-icon-size);
 min-width: var(--greeting-icon-size);
-
+transition: all .4s!important;
 }
 
 #header #greeting > ul > li > a {
@@ -1116,7 +1107,7 @@ min-width: 10.5em;
 padding: 5px 10px;
 border: var(--border-width) solid var(--glass-line);
 border-radius: var(--radius-big);
-background: #2c2840;
+background: var(--glass);
 font-size: 0.95em;
 vertical-align: middle;
 color: var(--txt-main);
@@ -1125,7 +1116,7 @@ color: var(--txt-main);
 
 select:not(select[multiple]):is(:hover,
 :focus) {
-background: var(--flat-bg);
+background: var(--glass);
 
 }
 
@@ -1214,8 +1205,7 @@ border: var(--border-width) solid var(--glass-line);
 border-radius: var(--radius-big);
 box-shadow: var(--shadow-box1);
 background: var(--glass-top);
-font-weight: var(--txt-bold);
-backdrop-filter: blur(8px);
+font-weight: var(--txt-bold); 
 padding: 10px 20px;
 
 }
@@ -1429,8 +1419,7 @@ padding: 0.125em;
 border: 1px solid var(--glass-line);
 border-radius: var(--radius-small);
 box-shadow: var(--shadow);
-background: var(--glass-top);
-backdrop-filter: blur(10px);
+background: var(--glass-top); 
 color: var(--txt-main);
 
 }
@@ -1460,8 +1449,7 @@ border: 1px solid var(--glass-line);
 border-radius: var(--radius-small);
 box-shadow: var(--shadow);
 background: var(--glass-top);
-font-size: 0.95em;
-backdrop-filter: blur(10px);
+font-size: 0.95em; 
 color: var(--txt-main);
 
 }
@@ -1522,7 +1510,7 @@ padding: 0.429em;
 border: 1px solid var(--glass-line);
 border-radius: var(--radius-small);
 box-shadow: var(--shadow);
-background: var(--bg6);
+background: var(--flat-bg);
 color: var(--txt-main);
 
 }
@@ -1694,7 +1682,7 @@ border-color: var(--glass-line);
 background: var(--glass-top);
 color: var(--int-btn-hgl-txt);
 transition: all .2s !important;
-
+box-shadow: none;
 }
 
 .actions a:active,
@@ -2002,12 +1990,7 @@ font-size: 0.8em;
 position: relative;
 z-index: 1;
 transition: all 0.2s ease;
-background: var(--tag-default-bg);
-font-family: "Geist Mono",
-ui-monospace,
-SFMono-Regular,
-Menlo,
-monospace !important;
+background: var(--tag-default-bg); 
 
 }
 
@@ -2492,7 +2475,7 @@ dt.series,
 dt.language,
 dt.tags,
 dt.stats {
-margin: 10px 0px!important;
+margin: 5px 0px!important;
 
 }
 
@@ -2504,9 +2487,7 @@ background: var(--glass) !important;
 box-shadow: none;
 overflow-wrap: anywhere;
 word-break: normal;
-margin-bottom: 3%;
-backdrop-filter: saturate(125%);
-overflow: hidden;
+margin-bottom: 3%; 
 }
 
 li.blurb,
@@ -2519,7 +2500,6 @@ border-radius: var(--radius-big);
 transition: transform 200ms,
 background-color 200ms,
 box-shadow 200ms!important;
-
 }
 
 
@@ -2535,8 +2515,7 @@ box-shadow: inset 0 1px 0 var(--glass-top),
 z-index: 50;
 transition: transform 200ms,
 background-color 200ms,
-box-shadow 200ms!important;
-
+box-shadow 200ms!important;  
 }
 
 li.blurb:focus-visible,
@@ -2574,8 +2553,7 @@ SFMono-Regular,
 Menlo,
 monospace;
 font-size: 11px;
-text-transform: uppercase;
-
+text-transform: uppercase; ;
 }
 
 .blurb .datetime:before {
@@ -3379,7 +3357,7 @@ border-block: 0.3em solid transparent;
 border-left: 0.5em solid;
 content: "";
 transition: transform 150ms;
-
+color: var(--accent);
 }
 
 .filters .expanded .expander::before {
@@ -4620,7 +4598,7 @@ fill: var(--txt-main);
 
 #stat_chart .google-visualization-tooltip path {
 stroke: var(--glass-line);
-fill: var(--bg6);
+fill: var(--flat-dark-bg);
 
 }
 
@@ -4808,9 +4786,9 @@ li.blurb #header.region > ul.navigation.actions > li.dropdown::before {
 content: none !important;
 
 }
-
+	 
 li.blurb #header.region > ul.navigation.actions > li.dropdown > .menu.dropdown-menu {
-z-index: 9999 !important;
+z-index: 150 !important; 
 box-sizing: border-box !important;
 width: max-content !important;
 min-width: 15em !important;
@@ -4821,8 +4799,7 @@ box-shadow: var(--shadow) !important;
 background: var(--flat-dark-bg) !important;
 font-size: 0.95em !important;
 left: auto !important;
-right: 0 !important;
-
+right: 0 !important; 
 }
 
 
@@ -4965,8 +4942,35 @@ input[type="checkbox"]:checked + [class*="toggle-track"] {
 background: var(--link-visited) !important;
 
 }
+	
+/*---------Backdrop filters-------------------------------------------------------------*/
 
+#header .dropdown-menu,
+#small_login {
+backdrop-filter: blur(10px) saturate(130%); 
+}
+	
+li.blurb,
+.blurb .blurb,
+.region.own + .dashboard li.blurb.own { 
+backdrop-filter: saturate(125%); 
+}
+	
+	
+.autocomplete .notice { 
+backdrop-filter: blur(10px); 
+}
 
+	
+.autocomplete div.dropdown ul { 
+backdrop-filter: blur(10px); 
+}
+
+form.verbose legend,
+.verbose form legend,
+form.single legend { 
+backdrop-filter: blur(8px); 
+}
 /*---------Mobile-----------------------------------------------------------------------*/
 @media (max-width: 960px) {
 	:root {
@@ -5205,6 +5209,22 @@ background: var(--link-visited) !important;
 	#main.dashboard {
 		width: 100%;
 	}
+	
+
+li.blurb:hover,
+li.picture.blurb:hover,
+.listbox li.blurb:hover,
+.toggled.blurb:hover,
+.region.own + .dashboard li.blurb.own:hover {
+transform: none!important;
+background: var(--glass)!important;
+box-shadow: inset 0 1px 0 var(--glass-top),
+0 24px 40px -24px var(--shadow);
+z-index: 50;
+transition: transform 200ms,
+background-color 200ms,
+box-shadow 200ms!important;  
+}
 }
 
 /*---------Tablet-----------------------------------------------------------------------*/
