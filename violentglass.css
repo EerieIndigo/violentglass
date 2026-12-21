@@ -1,9 +1,9 @@
 /* ==UserStyle==
-@name           Violent Glass - AO3 Skin
+@name           archiveofourown.org/users/EerieIndigo/skins
 @namespace      github.com/openstyles/stylus
-@version        1.2.0
+@version        1.0.0
 @description    A new userstyle
-@author         EerieIndigo
+@author         Me
 ==/UserStyle== */
 @-moz-document domain("archiveofourown.org") {
 
@@ -24,7 +24,6 @@
 --glass-strong: rgb(248 246 250 / .09);
 --glass-dark: rgb(0, 0, 0, .57);
 --glass-top: rgb(250 248 248 / .14);
-
 --shadow: rgb(0 0 0 / 0.55);
 --shadow-header: var(--shadow-box1);
 --shadow-buttons: 0 3px 8px 0 rgba(25, 23, 36, 0.33), 0 2px 0 0 rgba(70, 60, 90, 0.15);
@@ -39,8 +38,8 @@
 --text-soft: #ab9db3;
 --accent: #8c38e8;
 --link: #b782f1;
---link-hgl: rgb(240, 125, 239);
---link-visited: rgb(240, 125, 239);
+--link-hgl: rgb(198, 125, 240);
+--link-visited: rgb(198, 125, 240);
 --int-btn-bg: var(--bg2);
 --int-btn-border: var(--glass-line);
 --int-btn-txt: var(--txt-main);
@@ -100,10 +99,10 @@
 --tag-hgl-bg: var(--int-btn-hgl-bg);
 --tag-hgl-txt: var(--txt-alt2);
 --tag-hsl-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
---notice-bg: var(--glass-top);
---success-bg: var(--glass-top);
---caution-bg: var(--glass-top);
---alert-bg: var(--glass-top);
+--notice-bg: var(--glass);
+--success-bg: var(--glass);
+--caution-bg: var(--glass);
+--alert-bg: var(--glass);
 --notice-txt: rgb(229, 177, 248);
 --success-txt: rgb(229, 177, 248);
 --caution-txt: rgb(229, 177, 248);
